@@ -20,6 +20,7 @@ Each file in this repo is a **standalone snippet** you can copy, paste, and run.
 |----------|--------|---------------|
 | [Node.js](./node) | `node/` | Node 18+ (uses native `fetch`) |
 | [Python](./python) | `python/` | Python 3.7+ with `requests` (`pip install requests`) |
+| [Go](./golang) | `golang/` | Go 1.18+ (standard library only) |
 | [cURL](./curl) | `curl/` | Any terminal |
 
 ## Repo Structure
